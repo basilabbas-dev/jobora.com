@@ -1,6 +1,7 @@
 import DashboardLayout from "../components/dashboard/dashboardlayout";
 import ProfileSettings from "../components/settings/profilesetting";
-// import AppearanceSettings from "../components/settings/appearancesetting"
+import NotificationSettings from "../components/settings/notificationsetting";
+import AccountSettings from "../components/settings/accountsetting";
 
 import { User, Palette, Bell, LogOut } from "lucide-react";
 
@@ -68,7 +69,8 @@ export default function SettingsPage() {
         </div>
 
         <ProfileSettings />
-        {/* <AppearanceSettings /> */}
+        <NotificationSettings />
+        <AccountSettings />
       </div>
     </DashboardLayout>
   );
