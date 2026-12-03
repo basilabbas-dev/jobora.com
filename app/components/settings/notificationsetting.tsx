@@ -9,7 +9,7 @@ export default function NotificationSettings() {
 
   return (
     <section className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-5">
-      {/* Header */}
+
       <div className="flex items-center gap-3">
         <div className="rounded-lg bg-violet-500/10 p-3 text-violet-500">
           <Bell size={20} />
@@ -25,7 +25,6 @@ export default function NotificationSettings() {
         </div>
       </div>
 
-      {/* Email Notifications */}
       <div className="mt-6 flex items-center justify-between gap-4">
         <div className="flex items-center gap-3">
           <Mail size={20} className="text-[var(--muted)]" />
@@ -50,7 +49,6 @@ export default function NotificationSettings() {
 
       <div className="my-5 border-t border-[var(--border)]" />
 
-      {/* Interview Reminders */}
       <div className="flex items-center justify-between gap-4">
         <div className="flex items-center gap-3">
           <CalendarDays size={20} className="text-[var(--muted)]" />
