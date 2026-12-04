@@ -1,14 +1,17 @@
+
 "use client";
 
 import { useState } from "react";
+import { useRouter } from "next/navigation";
 import { LogOut, ShieldCheck } from "lucide-react";
 
 export default function AccountSettings() {
   const [showConfirmation, setShowConfirmation] = useState(false);
+  const router = useRouter();
 
   const handleLogout = () => {
-    // Logout functionality can be connected when authentication is added.
     setShowConfirmation(false);
+    router.push("/dashboard");
   };
 
   return (
@@ -24,7 +27,7 @@ export default function AccountSettings() {
             Account
           </h2>
           <p className="text-sm text-[var(--muted)]">
-            Manage your account access.
+            Manage your account settings.
           </p>
         </div>
       </div>
@@ -36,7 +39,7 @@ export default function AccountSettings() {
             Logout
           </h3>
           <p className="mt-1 text-xs text-[var(--muted)]">
-            Sign out of your HireFlow account.
+            Return to your dashboard.
           </p>
         </div>
 
@@ -54,7 +57,7 @@ export default function AccountSettings() {
       {showConfirmation && (
         <div className="mt-5 rounded-lg border border-[var(--border)] bg-[var(--surface-secondary)] p-4">
           <p className="text-sm text-[var(--foreground)]">
-            Are you sure you want to log out?
+            Are you sure you want to logout?
           </p>
 
           <div className="mt-3 flex justify-end gap-3">
